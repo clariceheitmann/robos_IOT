@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robos Industriais e IoT</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <h1>Robôs Industriais 4.0</h1>
+    <button id="botaoMenu" aria-controls="menu" aria-expanded="false">Menu</button>
+    <nav id="menu" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#conceitos">Conceitos</a>
+      <a href="#catalogo">Catálago</a>
+      <a href="#comparativo">Comparativo</a>
+      <a href="referencias.html">Referências</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" id="inicio">
+      <div>
+        <p class="destaque">Conheça o nosso catálogo!</p>
+        <h2>Robôs industriais utilizados em processos produtivos automatizados</h2>
+        <p>Um site sobre modelos de robôs industriais, suas integrações e aplicações com a Internet das Coisas (IoT).</p>
+      </div>
+      <figure class="foto-robo">
+        <img src="assets/img/robos.png" alt="Ilustracao de robotica industrial">
+        <figcaption>Ilustração de robôs industriais</figcaption>
+      </figure>
+    </section>
+
+    <section class="conceitos" id="conceitos">
+      <article>
+        <h3>Internet das Coisas (IoT)</h3>
+        <p>A Internet das Coisas (IoT) conecta objetos à internet para coletar e trocar dados automaticamente, sem intervenção humana. Presente em casas, saúde, transporte e indústria, ela usa sensores e redes sem fio para funcionar. Seus principais benefícios são automação, monitoramento remoto e maior eficiência nas decisões.</p>
+      </article>
+      <article>
+        <h3>Robótica Industrial</h3>
+        <p>A robótica industrial consiste no uso de robôs automatizados e programáveis para realizar tarefas de produção com alta precisão, velocidade e repetição, substituindo o trabalho humano em atividades pesadas, repetitivas ou perigosas. Essa tecnologia integra mecânica, eletrônica e computação, e oferece uma maior produtividade e mais segurança no trabalho.</p>
+      </article>
+      <article>
+        <h3>Automação Industrial</h3>
+        <p>A automação industrial utiliza tecnologias como softwares, robôs e sensores para controlar processos produtivos com pouca ou nenhuma intervenção humana. Presente na indústria moderna, ela monitora e ajusta operações em tempo real. Seus principais benefícios são maior eficiência, redução de custos e aumento da segurança.</p>
+      </article>
+      <article>
+        <h3>Robótica + IoT</h3>
+        <p>A Internet das Coisas Robóticas (IoRT) combina robótica e IoT, tornando máquinas inteligentes, conectadas e capazes de tomar decisões em tempo real. Ela permite automação baseada em dados, monitoramento remoto e integração com inteligência artificial. É aplicada em robôs industriais, logística e dispositivos domésticos inteligentes.</p>
+      </article>
+    </section>
+
+    <section class="area-filtros" id="catalogo" aria-label="Cadastro de robôs">
+      <div>
+        <p class="destaque">Selecione um tipo de robô</p>
+        <h2>Catálogo de Robôs Industriais</h2>
+        <p style="margin: 8px 0 0; max-width: 720px;">Cada tipo possui uma página com conceito, funcionamento, características, aplicações e exemplos comerciais.</p>
+      </div>
+    </section>
+
+    <section id="listaRobos" class="lista-robos" aria-label="Lista de robôs">
+      <a class="modelo" href="cartesiano.html">
+        <strong>Robô Cartesiano</strong>
+        <span>3 eixos • Precisão</span>
+      </a>
+      <a class="modelo" href="scara.html">
+        <strong>Robô SCARA</strong>
+        <span>4 eixos • Velocidade</span>
+      </a>
+      <a class="modelo" href="articulado.html">
+        <strong>Robô Articulado</strong>
+        <span>6 eixos • Flexibilidade</span>
+      </a>
+      <a class="modelo" href="cilindrico.html">
+        <strong>Robô Cilíndrico</strong>
+        <span>Volume cilíndrico</span>
+      </a>
+      <a class="modelo" href="delta.html">
+        <strong>Robô Delta</strong>
+        <span>Alta velocidade</span>
+      </a>
+      <a class="modelo" href="polar.html">
+        <strong>Robô Polar</strong>
+        <span>Alcance esférico</span>
+      </a>
+      <a class="modelo" href="cobot.html">
+        <strong>Robô Colaborativo</strong>
+        <span>Cobot • Segurança</span>
+      </a>
+    </section>
+
+
+
+    <section class="comparativo" id="comparativo">
+      <h2>Comparativo rápido</h2>
+      <table>
+        <thead>
+          <tr><th>Tipo</th><th>Movimento</th><th>Ponto forte</th><th>Aplicação comum</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="cartesiano.html">Cartesiano</a></td><td>Linear X, Y e Z</td><td>Precisão e simplicidade</td><td>Paletização</td></tr>
+          <tr><td><a href="scara.html">SCARA</a></td><td>Rotação horizontal + eixo Z</td><td>Velocidade</td><td>Montagem</td></tr>
+          <tr><td><a href="articulado.html">Articulado</a></td><td>Juntas rotativas</td><td>Flexibilidade</td><td>Soldagem</td></tr>
+          <tr><td><a href="cilindrico.html">Cilíndrico</a></td><td>Rotação + radial + vertical</td><td>Acesso ao redor da base</td><td>Carga e descarga</td></tr>
+          <tr><td><a href="delta.html">Delta</a></td><td>Cinemática paralela</td><td>Velocidade extrema</td><td>Embalagem</td></tr>
+          <tr><td><a href="polar.html">Polar</a></td><td>Rotação + inclinação + extensão</td><td>Alcance esférico</td><td>Fundição</td></tr>
+          <tr><td><a href="cobot.html">Colaborativo</a></td><td>Juntas sensorizadas</td><td>Trabalho perto de pessoas</td><td>Montagem e inspeção</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <button id="voltarTopo" class="voltar-topo">Topo</button>
+  <script src="script.js"></script>
+</body>
+</html>
